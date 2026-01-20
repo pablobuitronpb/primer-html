@@ -1,0 +1,23 @@
+.card {
+    border: 1px solid #ccc;
+    padding: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    
+}
+
+.site-header,
+.site-footer {
+    background-color: #eaeaea;
+    padding: 20px;
+    text-align: center;
+}
+
+.site-main {
+    padding: 40px 20px;
+    text-align: center;
+}
